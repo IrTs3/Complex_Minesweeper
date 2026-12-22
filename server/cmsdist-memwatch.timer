@@ -1,0 +1,11 @@
+[Unit]
+Description=每小时触发 cmsdist 内存水位看门
+
+[Timer]
+OnBootSec=10min
+OnUnitActiveSec=1h
+AccuracySec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
