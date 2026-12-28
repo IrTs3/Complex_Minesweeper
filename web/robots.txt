@@ -1,0 +1,7 @@
+# 开放站：游戏与学习站允许收录
+User-agent: *
+Allow: /
+Disallow: /gate/
+Disallow: /__login
+Disallow: /__logout
+Disallow: /api/

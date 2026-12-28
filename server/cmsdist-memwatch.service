@@ -1,0 +1,6 @@
+[Unit]
+Description=cmsdist 内存水位看门（超 650M 才重启释放碎片）
+
+[Service]
+Type=oneshot
+ExecStart=/opt/cmsgate/memwatch.sh
